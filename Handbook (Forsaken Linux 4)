@@ -1,3 +1,6 @@
+This is the Handbook of Forsaken Linux 4
+Additional Note: If the installation or installing packages like desktop environment or other packages fail you can simply retry on installlation simply type y but installing packages you can use pg up keyboard button on pc or laptop then retry the installation packages
+
 1 Download the iso https://fastly.mirror.pkgbuild.com/iso/2026.11.01/ then Select archlinux-2026.11.01-x86_64.iso
 2 Flash the USB Or similar using Rufus Or Similar
 3 When on Archiso
