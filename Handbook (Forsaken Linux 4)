@@ -86,7 +86,51 @@ run nano /etc/pacman.conf
 Then add on NoExtract
 Remove The # Then add this NoExtract = etc/os-release etc/lsb-release etc/issue
 
-FOR LEGACY BIOS AND UEFI Run nano /etc/default/grub
+9 Add Startup and Shutdown Sound
+  pacman -S git alsa-utils then git clone https://github.com/syslacklinux/Forsaken-Startup-And-Shutdown-Sounds.git then
+  mv /root/Forsaken-Startup-And-Shutdown-Sounds/startup.wav /usr/share/sounds
+  mv /root/Forsaken-Startup-And-Shutdown-Sounds/shutdown.wav /usr/share/sounds
+  Then rm -rf /root/Forsaken-Startup-And-Shutdown-Sounds
+  Then nano /etc/systemd/system/forsaken-startup-sound.service
+  Then add this
+
+[Unit]
+Description=Forsaken Linux Startup Sound
+After=sound.target
+Before=getty.target
+
+[Service]
+Type=oneshot
+ExecStart=aplay /usr/share/sounds/startup.wav
+
+[Install]
+WantedBy=getty.target
+
+Enable it systemctl enable forsaken-startup-sound.service
+
+Shutdown Sound
+
+nano /etc/systemd/system/forsaken-shutdown-sound.service
+
+Then add this
+
+[Unit]
+Description=Forsaken Linux Shutdown Sound
+DefaultDependencies=no
+Before=shutdown.target reboot.target halt.target
+
+[Service]
+Type=oneshot
+ExecStart=aplay /usr/share/sounds/shutdown.wav
+
+[Install]
+WantedBy=halt.target reboot.target shutdown.target
+
+Enable it
+
+systemctl enable forsaken-shutdown-sound.service
+
+10 FOR LEGACY BIOS AND UEFI Run nano /etc/default/grub
 
 Change GRUB_DISTRIBUTOR="Arch" To GRUB_DISTRIBUTOR="Forsaken" change GRUB_CMDLINE_LINUX_DEFAULT="loglevel=3 quiet" to GRUB_CMDLINE_LINUX_DEFAULT=""
 
