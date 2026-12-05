@@ -11,3 +11,5 @@ Looking for Forsaken Linux Lite?
 Get it here https://github.com/syslacklinux/Forsaken-Linux-Lite
 
 Forsaken Linux Subreddit https://www.reddit.com/r/ForsakenLinux/
+
+Try Forsaken Linux In VM https://github.com/syslacklinux/Try-Forsaken-Linux-On-Virtualbox/
