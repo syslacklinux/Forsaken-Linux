@@ -2,9 +2,9 @@ You can install desktop environment on Forsaken Linux
 
 to install
 
-For GNOME sudo pacman -S --needed gnome gnome-tweaks gnome-extra gdm --noconfirm
+For Full GNOME sudo pacman -S --needed gnome gnome-tweaks gnome-extra gdm --noconfirm
 -If you want Normal GNOME Installation sudo pacman -S --needed gnome gnome-tweaks gdm --noconfirm
-For KDE sudo pacman -S --needed plasma-meta plasma plasma-desktop plasma-bigscreen dolphin konsole firefox plasma-welcome plasma-login-manager --noconfirm
+For Full KDE sudo pacman -S --needed plasma-meta plasma plasma-desktop plasma-bigscreen dolphin konsole firefox plasma-welcome plasma-login-manager --noconfirm
 -If you want Only Plasma Meta sudo pacman -S --needed plasma-meta plasma-login-manager --noconfirm
 -For Plasma Only sudo pacman -S --needed plasma plasma-login-manager --noconfirm
 -For Plasma Bigscreen Only sudo pacman -S --needed plasma-bigscreen plasma-login-manager --noconfirm
